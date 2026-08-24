@@ -3,9 +3,10 @@
 Supplementary material for **"The transversal achievement game on a square grid"** — [arXiv:2608.13501](http://arxiv.org/abs/2608.13501). This repository contains everything used to produce the computational and formal results in the paper:
 
 * an exhaustive game-tree verifier that plays the strategy of §4 against every legal defense by O, for $n = 4, 5, 6$, checking every structural invariant the proof asserts;
-* the machine-generated verification reports those runs produced (the source of Table 1 and Appendix B);
-* a Lean 4 formalization of Theorem A and the supporting lemmas (Appendix C);
-* the figure-generation scripts for the diagrams in the paper and the worked $6 \times 6$ playthrough (Appendix D).
+* the machine-generated verification reports those runs produced;
+* the figure-generation scripts for the diagrams in the paper and the worked $6 \times 6$ playthrough.
+
+We also include a Lean 4 formalization of Theorem A and the supporting lemmas.
 
 ## Layout
 
@@ -21,7 +22,7 @@ results/                    Verification reports
   report_n6.json
 
 examples/                   Generated figures + move-history CSVs used in the paper
-playthrough_6x6/            Generated per-ply panels of the Appendix D playthrough
+playthrough_6x6/            Generated per-ply panels of the example playthrough
 
 lean_verification/          Lean 4 formalization (see below)
 ```
