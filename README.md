@@ -4,15 +4,14 @@ Supplementary material for **"The transversal achievement game on a square grid"
 
 * an exhaustive game-tree verifier that plays the strategy of §4 against every legal defense by O, for $n = 4, 5, 6$, checking every structural invariant the proof asserts;
 * the machine-generated verification reports those runs produced (the source of Table 1 and Appendix B);
-* a Lean 4 formalization of Theorem A and the supporting lemmas (Appendix C);
-* the figure-generation scripts for the diagrams in the paper and the worked $6 \times 6$ playthrough (Appendix D).
+* a Lean 4 formalization of Theorem A and the supporting lemmas (Appendix C).
+
+The figures in the paper are drawn in TikZ, directly in its LaTeX source.
 
 ## Layout
 
 ```
 transversal_verify.py       Exhaustive verification of the claims of the paper
-transversal_examples.py     Regenerates the figures and worked examples in examples/
-transversal_playthrough.py  Regenerates the 6x6 playthrough panels in playthrough_6x6/
 transversal_play.py         Interactive click-to-play board, for exploring the game by hand
 
 results/                    Verification reports
@@ -20,17 +19,12 @@ results/                    Verification reports
   report_n5.json
   report_n6.json
 
-examples/                   Generated figures + move-history CSVs used in the paper
-playthrough_6x6/            Generated per-ply panels of the Appendix D playthrough
-
 lean_verification/          Lean 4 formalization (see below)
 ```
 
-`examples/` and `playthrough_6x6/` hold generated PNG and CSV output; both directories are reproduced from scratch by running their respective scripts.
-
 ## Requirements
 
-The Python scripts target Python 3.9+ and use only the standard library plus `matplotlib` (needed for the three figure/interaction scripts; `transversal_verify.py` needs nothing beyond the standard library).
+The Python scripts target Python 3.9+ and use only the standard library, except that `transversal_play.py` also needs `matplotlib`.
 
 ```bash
 pip install matplotlib
